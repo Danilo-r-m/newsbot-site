@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Política de Privacidade — NewsBot</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.6;color:#111;background:#f7f7f8;padding:24px;}
+    .container{max-width:900px;margin:32px auto;background:#fff;border-radius:8px;padding:28px;box-shadow:0 6px 18px rgba(20,20,30,0.06);}
+    h1{font-size:26px;margin-bottom:8px;}
+    h2{font-size:18px;margin-top:20px;}
+    p{margin:10px 0;}
+    code{background:#eef;padding:2px 6px;border-radius:4px;}
+    .meta{color:#666;font-size:13px;margin-bottom:18px;}
+    footer{margin-top:28px;color:#666;font-size:13px;}
+    ul{margin-left:20px;}
+    .note{background:#fffbe6;border-left:4px solid #ffd54f;padding:10px 12px;border-radius:6px;color:#5a4b00;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Política de Privacidade — NewsBot</h1>
+    <div class="meta">Última atualização: 15/11/2025</div>
+
+    <p>Esta Política de Privacidade explica como o <strong>NewsBot</strong> coleta, utiliza, armazena e protege informações quando utilizado em servidores do Discord. Ao adicionar ou utilizar o bot, você concorda com os termos descritos abaixo.</p>
+
+    <h2>1. Informações que coletamos</h2>
+    <p>O NewsBot coleta apenas os dados necessários para seu funcionamento:</p>
+    <ul>
+      <li>ID do servidor (guild_id)</li>
+      <li>ID dos canais configurados (canal de notícias e canal de logs)</li>
+      <li>Palavras‑chave configuradas pelos administradores</li>
+      <li>Intervalos de envio configurados</li>
+      <li>URLs de notícias já enviadas (para evitar duplicação)</li>
+      <li>Logs de operação essenciais (erros, falhas de API, status)</li>
+    </ul>
+    <p><strong>O NewsBot não coleta mensagens de usuários, dados pessoais, IPs ou qualquer informação sensível.</strong></p>
+
+    <h2>2. Como usamos as informações</h2>
+    <p>Os dados coletados são utilizados exclusivamente para:</p>
+    <ul>
+      <li>Enviar notícias nos canais configurados</li>
+      <li>Evitar reenvio de mesmas notícias</li>
+      <li>Preservar configurações entre reinicializações</li>
+      <li>Diagnóstico e correção de erros</li>
+    </ul>
+
+    <h2>3. Compartilhamento de dados</h2>
+    <p>O NewsBot não compartilha informações com terceiros, exceto quando:</p>
+    <ul>
+      <li>Exigido por lei</li>
+      <li>Necessário para cumprir requisitos de APIs externas</li>
+    </ul>
+    <p>Nenhum dado é vendido ou divulgado para fins publicitários.</p>
+
+    <h2>4. Armazenamento e segurança</h2>
+    <p>As configurações são salvas localmente em um arquivo (ex.: <code>configs.json</code>) no ambiente onde o bot está hospedado.</p>
+    <p>Boas práticas de segurança devem ser aplicadas pelo proprietário do ambiente (backup seguro, permissões de arquivo, etc.).</p>
+    <div class="note">
+      <strong>Nota:</strong> não armazene tokens ou credenciais expostas publicamente. Caso o token do bot vaze, regenere-o imediatamente no portal de desenvolvedores do Discord.
+    </div>
+
+    <h2>5. Conteúdo de terceiros</h2>
+    <p>As notícias são obtidas de APIs externas e fontes públicas (por exemplo, NewsAPI). O desenvolvedor não se responsabiliza pela veracidade, precisão ou disponibilidade do conteúdo de terceiros.</p>
+
+    <h2>6. Direitos dos usuários</h2>
+    <p>Administradores do servidor podem, a qualquer momento:</p>
+    <ul>
+      <li>Remover o bot do servidor</li>
+      <li>Solicitar limpeza das configurações do servidor</li>
+      <li>Solicitar remoção de dados persistidos relacionados ao servidor</li>
+    </ul>
+    <p>Para solicitações, entre em contato com o desenvolvedor do bot via Discord.</p>
+
+    <h2>7. Alterações nesta política</h2>
+    <p>Esta Política pode ser atualizada periodicamente. O uso contínuo do bot após alterações implica concordância com a versão atualizada.</p>
+
+    <h2>8. Contato</h2>
+    <p>Para dúvidas ou solicitações relacionadas à privacidade, entre em contato com o desenvolvedor através do Discord.</p>
+
+    <footer>
+      <p>&copy; NewsBot — Todos os direitos reservados.</p>
+    </footer>
+  </div>
+</body>
+</html>
